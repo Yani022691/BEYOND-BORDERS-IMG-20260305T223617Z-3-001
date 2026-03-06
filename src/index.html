@@ -34,26 +34,54 @@
         </div>
     </header>
 
-<!--hero section-->
-    <section class="max-w-7xl mx-auto grid  gap=1  px-6 py-16 justify-center">
-      <div class="container md:px-40">
-        <!--wrapper-->
-        <div class="grid grid-cols-2 gap-10 ">
-            <!--right-->
-            <div>
-            <h2 class="text-5xl font-bold text-primary "><strong>Uncover the World's Hidden Wonders</strong></h2>
-            <p class="mb-6 text-gray-600">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reprehenderit temporibus quia nemo excepturi rem cum, vero, omnis earum, corrupti ex numquam nulla iusto molestias assumenda.</p>
-            <!--button-->
-            <a class="bg-green-700 text-white px-6 py-3 rounded" href="#">Plan your trip</a>    
-            </div>
-             <!--left-->
-            <div class="grid grid-cols-2 gap-4">
-                <img src="../BEYOND BORDERS IMG/banner1.png" class="rounded-xl h-64 object-cover" alt="home-banner">
-            <img src="../BEYOND BORDERS IMG/banner2.png" class="rounded-xl h-64 object-cover" alt="home-banner">
-        <img src="../BEYOND BORDERS IMG/banner3.png" class="rounded-xl h-64 object-cover col-span-2" alt="home-banner"></div>
-        </div>
+<!-- HERO -->
+<section class=" pt-32 pb-20 bg-gray-100 relative overflow-hidden">
+
+  <!-- Map background -->
+  <img 
+    src="../BEYOND BORDERS IMG/map.png"
+    class="absolute right-60 top-20 opacity-40 w-175"
+    alt="map"
+  />
+
+  <div class="container grid md:grid-cols-2 gap-10 items-center">
+
+    <!-- LEFT CONTENT -->
+    <div>
+      <h1 class="text-6xl font-bold text-green-900 leading-tight">
+        Uncover the <br>
+        World’s <span class="text-green-950/60">Hidden</span> 
+      </h1>
+      <div class=" flex">
+        <h1 class="text-6xl text-green-900 font-bold">Wonders</h1>
+        <img class="w-50 h-10" src="../BEYOND BORDERS IMG/banner-line.png" alt="banner_line">
       </div>
-    </section>
+      <p class="mt-6 max-w-md text-gray-600">
+        Find the unique moments and hidden gems that ignite unforgettable experiences.
+        From rare encounters to remarkable destinations we help you uncover the spark
+        that turns every trip into a cherished story.
+      </p>
+      <div class="flex flex-row items-center pt-3 gap-5"> 
+        <div><button class="mt-6 bg-green-900 text-white px-6 py-3 rounded-lg">Plan your trip </button></div>    
+      <div class="absolute ml-35"><img class="relative" src="../BEYOND BORDERS IMG/airplane.png" alt="airplane"></div>
+    </div>
+    </div>
+
+    <!-- RIGHT IMAGES -->
+    <div class="grid md:grid-cols-2 md:gap-2">
+
+      <img 
+        src="../BEYOND BORDERS IMG/banner1.png"
+        class="rounded-2xl  object-cover col-span-1 row-span-2">
+      <img 
+        src="../BEYOND BORDERS IMG/banner2.png"
+        class="rounded-2xl  object-cover" >
+      <img 
+        src="../BEYOND BORDERS IMG/banner3.png"
+        class="rounded-2xl object-cover">
+    </div>
+  </div>
+</section>
 
     <!-- destinations-->
 <section class="bg-green-900 text-white py-20">
@@ -185,21 +213,68 @@
 
 <!-- highlights -->
 
-<section class="bg-green-900 text-white py-16">
-    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10">
-        <div>
-            <h2 class="text-3xl font-bold mb-6">
-            Beyond Borders Highlights</h2>
-            <p class="text-sm">
-            An unforgettable journey through Turkey shared by travelers.</p>
+<!-- highlights -->
+    <section class="bg-green-900 py-20 text-white">
+      <div class="container">
+        <h2 class="mb-12 text-white">Beyond Border Highlights</h2>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
+          <!-- highlight images -->
+          <div class="grid grid-cols-1 h-100 sm:grid-cols-3 gap-6 order-2">
+            <!-- card 1 -->
+            <div class="relative overflow-hidden rounded-2xl">
+              <img
+                src="../BEYOND BORDERS IMG/highlight1.png"
+                class="w-full h-full object-cover"
+              />
+            </div>
+
+            <!-- card 2 -->
+            <div class="relative overflow-hidden rounded-2xl">
+              <img
+                src="../BEYOND BORDERS IMG/highlight2.png"
+                class="w-full h-full object-cover"
+              />
+            </div>
+
+            <!-- card 3 -->
+            <div class="relative overflow-hidden rounded-2xl">
+              <img
+                src="../BEYOND BORDERS IMG/highlight3.png"
+                class="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+          <!-- text -->
+          <div class="order-1 text-white/90 leading-relaxed space-y-6">
+            <div class="grid grid-cols-2">
+              <!-- image -->
+              <div class="flex items-center gap-10">
+                <img
+                  class="rounded-full h-30 w-30"
+                  src="../BEYOND BORDERS IMG/banner3.png"
+                  alt="Sellah Belle"
+                />
+             <!-- belle name -->
+              <div >
+                <h5>Sellah Belle</h5>
+                <h6>Dolores, Quezon</h6>
+              </div>
+              </div>
+
+            </div>
+            <h3>An Unforgettable Journey Through Turkey</h3>
+            <p>
+              Thanks to Beyond Bordera, my trip to Turkey was truly magical.
+              Their expert guides and insider tips led me to hidden gems and
+              must-see spots I would have missed otherwise. The suggested
+              itinerary made exploring Istanbul's vibrant streets and
+              Cappadocia's stunning landscapes effortless. I'm already looking
+              forward to my next adventure with Beyond Borders!
+            </p>
+          </div>
         </div>
-        <div class="flex gap-4">
-        <img src="../BEYOND BORDERS IMG/highlight1.png" class="rounded-xl w-30">
-        <img src="../BEYOND BORDERS IMG/highlight2.png" class="rounded-xl w-25">
-        <img src="../BEYOND BORDERS IMG/highlight3.png" class="rounded-xl w-20">
-        </div>
-    </div>
-</section>
+      </div>
+    </section>
 
 <!-- cta-->
 <section class="relative w-full h-[500px]">
